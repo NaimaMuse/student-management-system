@@ -1,2 +1,1 @@
-This project is built using HTML, CSS, and JavaScript.
-
+This project is built using HTML, CSS, JavaScript and includes a login feature.
