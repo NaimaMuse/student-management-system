@@ -8,3 +8,5 @@ This project is built using HTML, CSS, JavaScript and includes a login feature.
 
 - edited and updated
 - 
+<img width="845" height="473" alt="image" src="https://github.com/user-attachments/assets/64896bcb-38d7-41f8-bac0-678d38abe1e2" />
+<img width="870" height="294" alt="image" src="https://github.com/user-attachments/assets/842f9704-8cd9-4fe1-ae08-c6f7d7f4dbf4" />
